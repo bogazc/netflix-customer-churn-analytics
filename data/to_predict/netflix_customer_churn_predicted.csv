@@ -73,10 +73,10 @@ d46ef810-1b0d-3e37-6c6d-e374654871a6,59,Female,Standard,23.82,43,Africa,Laptop,1
 eb5a0b23-e913-081a-370a-ab00d561615a,37,Male,Premium,3.67,55,Europe,Tablet,17.99,Gift Card,1,0.07,Documentary,1
 e8084c5f-bbef-a6f6-652f-0c3e8e156e37,65,Female,Basic,3.68,44,South America,Tablet,8.99,Crypto,4,0.08,Horror,1
 f069550b-2a61-171d-8ba8-54a8203d205e,36,Female,Premium,7.64,47,South America,Desktop,17.99,PayPal,3,0.16,Comedy,1
-9feb8e9e-8fe0-d919-12ac-4ec331266744,66,Male,Basic,25.33,28,Africa,Laptop,8.99,Crypto,1,0.87,Comedy,1
-14801d0f-e2cb-19ea-9bf1-0c5cd6b39b51,53,Female,Basic,12.18,41,Oceania,Laptop,8.99,Credit Card,4,0.29,Comedy,0
+9feb8e9e-8fe0-d919-12ac-4ec331266744,66,Male,Basic,25.33,28,Africa,Laptop,8.99,Crypto,1,0.87,Comedy,0
+14801d0f-e2cb-19ea-9bf1-0c5cd6b39b51,53,Female,Basic,12.18,41,Oceania,Laptop,8.99,Credit Card,4,0.29,Comedy,1
 d658450c-f0da-fc95-98b0-7c47bc601e3d,42,Female,Standard,6.85,28,North America,Desktop,13.99,Gift Card,4,0.24,Action,0
-8aee16ad-79bb-00ab-6a4b-6b25ca16ae20,29,Male,Basic,21.16,47,Africa,Mobile,8.99,Gift Card,3,0.44,Action,0
+8aee16ad-79bb-00ab-6a4b-6b25ca16ae20,29,Male,Basic,21.16,47,Africa,Mobile,8.99,Gift Card,3,0.44,Action,1
 0e54023e-9ff2-30ca-f52f-3c442631466c,67,Female,Standard,4.75,45,Europe,Tablet,13.99,Credit Card,2,0.1,Romance,1
 09b1de20-fc5d-042f-880f-9eaabea41cc2,50,Male,Standard,7.14,7,South America,Laptop,13.99,PayPal,5,0.89,Romance,0
 b9a7a5dd-e175-e58d-95ac-ef467a452a70,64,Other,Premium,5.67,47,North America,Desktop,17.99,Credit Card,3,0.12,Sci-Fi,1
@@ -118,12 +118,12 @@ a4032a85-f52a-3393-0109-091b7920d0f9,57,Female,Premium,11.73,8,South America,Mob
 13f30bd2-2d6f-61dd-f387-088dccf9c891,43,Male,Standard,11.97,54,North America,Tablet,13.99,PayPal,5,0.22,Romance,0
 52a78ca5-329b-d07c-8c0b-c78236f5695e,45,Male,Premium,7.04,41,Asia,Mobile,17.99,Credit Card,1,0.17,Drama,1
 9873937d-a488-964b-5db7-71bf1fcac7ad,34,Female,Basic,9.08,59,North America,Laptop,8.99,Gift Card,2,0.15,Drama,1
-0d1583b7-06d0-a05d-1b22-4265b28a6b6f,70,Other,Basic,14.18,37,North America,TV,8.99,PayPal,4,0.37,Romance,0
+0d1583b7-06d0-a05d-1b22-4265b28a6b6f,70,Other,Basic,14.18,37,North America,TV,8.99,PayPal,4,0.37,Romance,1
 2565429a-8687-dfc6-5a17-46021b0c39f2,37,Male,Standard,23.29,22,Asia,TV,13.99,Debit Card,2,1.01,Action,0
 1a13b7dc-a84b-60fe-5bff-1847ac67237c,56,Female,Premium,18.89,12,North America,Tablet,17.99,Credit Card,1,1.45,Horror,0
 ad0be18b-140c-5f23-3deb-765ba9646106,53,Male,Premium,8.74,54,Oceania,Mobile,17.99,PayPal,3,0.16,Drama,1
 97ba7c1e-65d2-a17e-e710-db502f008c13,26,Male,Premium,8.26,44,Africa,TV,17.99,Credit Card,2,0.18,Action,1
-8506ead5-c471-221e-de6a-4d3bf6691e3c,21,Male,Premium,18.61,31,Asia,Mobile,17.99,Gift Card,1,0.58,Sci-Fi,1
+8506ead5-c471-221e-de6a-4d3bf6691e3c,21,Male,Premium,18.61,31,Asia,Mobile,17.99,Gift Card,1,0.58,Sci-Fi,0
 5d9b3684-7942-f3fd-d69c-30078dcf8729,62,Female,Premium,0.98,43,Oceania,Laptop,17.99,Crypto,4,0.02,Romance,1
 24e04455-599e-311c-7426-e40101fb79ea,31,Male,Basic,14.12,45,South America,Desktop,8.99,Gift Card,1,0.31,Romance,1
 cf1c4039-69f6-3f9f-f270-60e2e6216abd,52,Male,Standard,16.64,26,Asia,Tablet,13.99,Debit Card,2,0.62,Sci-Fi,0
@@ -142,7 +142,7 @@ f459c6ef-1161-bc54-d78a-6ded9ee74869,36,Other,Premium,10.63,29,Europe,Laptop,17.
 8e3a306c-d8dc-85c1-af63-62e656f2b42b,67,Other,Basic,36.08,37,Asia,Laptop,8.99,Crypto,2,0.95,Action,0
 d56f5171-3c0a-b91d-d0b9-3bb30fff8cb2,27,Male,Basic,22.34,24,North America,TV,8.99,Crypto,4,0.89,Documentary,0
 833a3d24-b112-56e3-2354-f2fa7fdf31e1,42,Male,Standard,0.96,0,South America,Tablet,13.99,Crypto,5,0.96,Documentary,0
-18266ecd-5b38-eebd-9f8c-57470b11cbfb,18,Female,Basic,3.43,14,South America,Tablet,8.99,PayPal,4,0.23,Drama,0
+18266ecd-5b38-eebd-9f8c-57470b11cbfb,18,Female,Basic,3.43,14,South America,Tablet,8.99,PayPal,4,0.23,Drama,1
 b483a04e-0bd4-a785-e060-f3b3e39543c6,24,Male,Standard,18.28,7,Africa,TV,13.99,PayPal,1,2.28,Action,0
 05057753-ed23-cc6a-0e89-a17985f66e5a,21,Male,Premium,10.29,26,Asia,Desktop,17.99,Debit Card,4,0.38,Romance,0
 2363be53-faa2-2be9-cdce-f83d6fd0426e,57,Female,Standard,6.65,25,Africa,Desktop,13.99,Debit Card,4,0.26,Horror,0
@@ -157,7 +157,7 @@ dd0b027e-5e76-8730-1e1c-cf48d761f351,65,Male,Basic,29.74,15,South America,Laptop
 75ff225e-2519-da2e-514e-81dc0e7886d7,45,Male,Premium,3.54,54,Europe,Desktop,17.99,Gift Card,1,0.06,Drama,1
 58b5b7f6-45a9-0a83-fd2a-127df01297e2,64,Male,Basic,1.78,23,Africa,Mobile,8.99,Gift Card,2,0.07,Documentary,1
 fef4d0a2-1114-78db-772a-e23168967331,67,Male,Standard,29.6,13,Asia,Tablet,13.99,Gift Card,3,2.11,Horror,0
-6622750e-7cfa-4b66-0128-c9c91b689986,33,Other,Standard,0.66,4,Europe,Laptop,13.99,Crypto,1,0.13,Horror,0
+6622750e-7cfa-4b66-0128-c9c91b689986,33,Other,Standard,0.66,4,Europe,Laptop,13.99,Crypto,1,0.13,Horror,1
 1f7d638c-bac0-f618-7e3f-9920c3e6d915,38,Male,Premium,15.49,44,Europe,Tablet,17.99,Debit Card,1,0.34,Comedy,1
 787a0e5e-c0a9-6bd7-eca0-68bdf980a3d3,51,Male,Standard,6.4,42,South America,Mobile,13.99,Credit Card,2,0.15,Documentary,1
 30e2314c-6f40-1f62-eafa-77f5d5bbe2b4,39,Female,Standard,2.26,25,Oceania,Desktop,13.99,Gift Card,4,0.09,Romance,1
@@ -169,9 +169,9 @@ b679d967-dfc8-594f-7869-54cde2bfbbe1,25,Female,Standard,1.29,24,South America,TV
 5f938780-328e-25b6-05d2-e3d37cd3d466,19,Other,Premium,8.55,38,North America,Mobile,17.99,Crypto,2,0.22,Drama,1
 6e1eb5d8-736b-bcd3-21c5-48fa454a2177,55,Male,Basic,7.73,0,Asia,Mobile,8.99,Crypto,3,7.73,Drama,0
 40e787d8-dcb1-eff5-020f-dcf05a80cbef,47,Female,Standard,38.39,59,South America,TV,13.99,Gift Card,3,0.64,Horror,0
-71ce2e64-5ccb-77e6-c141-cd6f38da89e8,67,Female,Basic,11.47,60,Europe,Mobile,8.99,Debit Card,4,0.19,Comedy,0
+71ce2e64-5ccb-77e6-c141-cd6f38da89e8,67,Female,Basic,11.47,60,Europe,Mobile,8.99,Debit Card,4,0.19,Comedy,1
 b1373ecf-a9d7-a425-54a7-bb204139f9a5,48,Male,Basic,1.43,52,Asia,Tablet,8.99,PayPal,2,0.03,Comedy,1
-4a93d03e-b8ae-b9bd-1b85-e6c7c2c25c87,66,Male,Basic,2.96,5,South America,Desktop,8.99,Gift Card,4,0.49,Comedy,1
+4a93d03e-b8ae-b9bd-1b85-e6c7c2c25c87,66,Male,Basic,2.96,5,South America,Desktop,8.99,Gift Card,4,0.49,Comedy,0
 e06949c7-c906-7b87-eb56-dc91dcf99033,45,Male,Premium,4.03,49,Europe,Desktop,17.99,PayPal,3,0.08,Horror,1
 a65d1e96-ea4d-2929-9b44-c99ecc7d7bc8,64,Female,Premium,2.0,60,Europe,TV,17.99,Debit Card,2,0.03,Drama,1
 b57a75c4-128d-4c26-65b1-05cae01d6bba,57,Other,Basic,4.94,58,Oceania,Desktop,8.99,Crypto,3,0.08,Romance,1
@@ -204,7 +204,7 @@ f93ffee1-933c-cf37-147d-4aa37cb00341,65,Other,Standard,0.48,52,Oceania,Mobile,13
 677b9e8c-36dc-020e-1b61-505d3488a5a9,58,Female,Standard,8.73,11,Africa,Desktop,13.99,Gift Card,5,0.73,Drama,0
 3a56103d-2abd-0451-1ec8-f6ac25f161b8,46,Male,Premium,4.79,56,Oceania,Laptop,17.99,Debit Card,5,0.08,Documentary,1
 d3da7aa5-63d3-2713-dd6f-a056d93d79bd,35,Female,Standard,6.18,33,South America,Mobile,13.99,PayPal,1,0.18,Drama,1
-da3dfedc-7e6c-d436-7fa6-1a6545ee9ade,18,Male,Basic,21.58,46,Africa,TV,8.99,Credit Card,3,0.46,Drama,0
+da3dfedc-7e6c-d436-7fa6-1a6545ee9ade,18,Male,Basic,21.58,46,Africa,TV,8.99,Credit Card,3,0.46,Drama,1
 e134df1f-3e7f-12e8-814c-586039d676b0,26,Other,Standard,13.32,4,Africa,Tablet,13.99,Credit Card,1,2.66,Documentary,0
 ab29a370-a6f8-ef64-dac3-32604fdc9006,65,Male,Premium,10.2,45,Africa,Laptop,17.99,Crypto,2,0.22,Sci-Fi,1
 d51814e9-1950-d8c2-ae9f-58ecf4cf1490,58,Female,Standard,32.8,44,Europe,Mobile,13.99,PayPal,1,0.73,Documentary,0
@@ -221,14 +221,14 @@ a73a8a72-98f8-ff1f-909b-d150f28b4a25,66,Female,Standard,11.96,47,South America,T
 a87c10a8-6b9d-5b69-ef5a-3b39aa4bf768,59,Female,Premium,10.81,47,Europe,Desktop,17.99,Credit Card,1,0.23,Drama,1
 47951c6d-6f87-37b3-ae22-dd8d53c4ea78,40,Male,Standard,3.94,43,Africa,Tablet,13.99,PayPal,3,0.09,Romance,1
 ba0a4a9d-f9aa-eccf-17b3-a01725def57e,53,Male,Standard,12.49,26,Oceania,Tablet,13.99,Debit Card,2,0.46,Drama,0
-8414adc1-b88f-5b4a-b59f-07de78cacf31,43,Other,Premium,0.32,30,South America,Mobile,17.99,Credit Card,4,0.01,Documentary,1
-dec6de08-698c-48c1-82a1-8fc3fcac3138,49,Female,Basic,54.43,24,Europe,Mobile,8.99,Crypto,1,2.18,Comedy,1
+8414adc1-b88f-5b4a-b59f-07de78cacf31,43,Other,Premium,0.32,30,South America,Mobile,17.99,Credit Card,4,0.01,Documentary,0
+dec6de08-698c-48c1-82a1-8fc3fcac3138,49,Female,Basic,54.43,24,Europe,Mobile,8.99,Crypto,1,2.18,Comedy,0
 20c471fe-dd61-e19b-ff74-4509d19ff599,52,Male,Standard,1.78,18,South America,Laptop,13.99,Debit Card,2,0.09,Sci-Fi,1
 c6ea5959-e064-97f6-365e-4f465a62f116,60,Other,Premium,5.68,53,South America,Tablet,17.99,Debit Card,2,0.11,Action,1
 67c154e0-f40e-2035-5da0-f253898a5ba9,42,Male,Standard,3.69,22,North America,Laptop,13.99,Debit Card,4,0.16,Action,0
 a92c0954-22d4-b554-fa23-ce7e9dceea20,22,Male,Premium,3.9,56,South America,Tablet,17.99,Gift Card,3,0.07,Drama,1
 1d98ce8a-73e0-36e5-bc9f-46fe750942bb,20,Female,Standard,31.24,55,Asia,Desktop,13.99,PayPal,4,0.56,Horror,0
-40130498-872d-f938-e209-65dfd6b35f18,64,Male,Basic,15.26,53,North America,Tablet,8.99,PayPal,4,0.28,Action,0
+40130498-872d-f938-e209-65dfd6b35f18,64,Male,Basic,15.26,53,North America,Tablet,8.99,PayPal,4,0.28,Action,1
 ebeedbb5-e454-a8d7-224a-de76c106e991,64,Female,Standard,20.78,44,South America,Mobile,13.99,Gift Card,1,0.46,Sci-Fi,0
 929cb7cf-61dd-f8ed-77cd-6c085c026684,35,Female,Premium,9.64,33,South America,Mobile,17.99,Credit Card,5,0.28,Documentary,0
 9b1fed68-26d8-1a3b-ea9c-5edd4d203122,67,Other,Standard,23.96,14,Africa,Mobile,13.99,Gift Card,2,1.6,Drama,0
@@ -265,7 +265,7 @@ ee774fa6-1d1c-34ed-8edb-fd0f59ec2f96,68,Other,Premium,3.16,41,Europe,Tablet,17.9
 d7ce8f71-326d-d2f1-db63-ac65971c67fa,70,Female,Basic,17.87,42,South America,Desktop,8.99,Crypto,5,0.42,Romance,1
 dadafa4a-45bf-6f48-b39e-aaa4742789ef,67,Male,Basic,0.24,25,Europe,Mobile,8.99,Crypto,3,0.01,Action,1
 04aa2714-d439-f4ba-fd08-fa69a3b730df,51,Other,Basic,1.22,23,Africa,TV,8.99,Crypto,5,0.05,Comedy,1
-bb7794c7-0c09-e02a-1258-ceabcc4debf9,53,Female,Standard,0.49,0,Oceania,Desktop,13.99,Debit Card,1,0.49,Sci-Fi,0
+bb7794c7-0c09-e02a-1258-ceabcc4debf9,53,Female,Standard,0.49,0,Oceania,Desktop,13.99,Debit Card,1,0.49,Sci-Fi,1
 48f0f825-5489-e6c0-aa08-db1b05e2a02a,41,Female,Premium,5.34,19,North America,Tablet,17.99,PayPal,1,0.27,Comedy,0
 9781a342-885b-458a-5327-d2c83c748d1c,40,Female,Standard,6.5,40,Europe,Laptop,13.99,PayPal,1,0.16,Comedy,1
 0a2c1d0a-0196-7eb9-7d48-d75225c25d98,64,Male,Standard,9.2,35,Europe,Desktop,13.99,Gift Card,5,0.26,Drama,1
@@ -315,7 +315,7 @@ abfe7224-e271-2a74-b431-73b9f70bdccb,23,Other,Standard,0.58,33,Africa,Laptop,13.
 f830012e-dc5c-de49-3331-7fabb65dfac3,70,Female,Premium,17.57,60,Africa,Desktop,17.99,Debit Card,1,0.29,Romance,1
 35e87613-5237-d5f6-c003-37ca4a81235a,27,Female,Basic,17.27,6,Europe,TV,8.99,Debit Card,1,2.47,Horror,0
 6cb7eda6-5a86-0046-0400-ff1c69be7795,65,Female,Premium,20.19,0,Europe,Tablet,17.99,Credit Card,4,20.19,Documentary,0
-076741e5-1d2b-b8e0-dec4-4e14acffb89b,69,Other,Basic,15.18,20,South America,TV,8.99,Credit Card,1,0.72,Comedy,1
+076741e5-1d2b-b8e0-dec4-4e14acffb89b,69,Other,Basic,15.18,20,South America,TV,8.99,Credit Card,1,0.72,Comedy,0
 052ed612-9712-55f8-2fae-7369a06c30ec,38,Male,Standard,1.49,56,Oceania,Desktop,13.99,Debit Card,1,0.03,Drama,1
 b649ae82-67bb-f1b5-0259-2c04f9fef6b4,21,Female,Premium,11.77,19,Africa,TV,17.99,PayPal,2,0.59,Romance,0
 ab451199-caed-942d-fcda-de7223044f57,61,Male,Basic,0.48,29,Asia,Laptop,8.99,Debit Card,3,0.02,Drama,1
@@ -327,25 +327,25 @@ a6446747-da3b-94ec-688d-bbb53cbd3a64,30,Other,Basic,4.57,40,Oceania,Laptop,8.99,
 df03c913-f9d8-9ed2-6365-5378c3cd72ed,47,Other,Standard,8.15,42,Oceania,Desktop,13.99,Debit Card,2,0.19,Documentary,1
 3514537b-dacf-a780-2a5f-54d318236c74,25,Male,Standard,6.04,24,South America,Mobile,13.99,Crypto,3,0.24,Romance,0
 c1240f85-cbdd-79e8-5164-283d255d523a,25,Other,Premium,0.28,44,North America,Tablet,17.99,PayPal,4,0.01,Action,1
-19f0f8ed-5c3c-aeeb-40c3-92fb4a4be1ea,68,Male,Basic,11.89,53,North America,Laptop,8.99,Debit Card,4,0.22,Horror,0
+19f0f8ed-5c3c-aeeb-40c3-92fb4a4be1ea,68,Male,Basic,11.89,53,North America,Laptop,8.99,Debit Card,4,0.22,Horror,1
 c4dcda04-9cb7-21f5-3cba-0328afea20e4,51,Male,Standard,2.53,13,South America,Desktop,13.99,Crypto,1,0.18,Drama,1
 9a66aab0-7e8b-9686-951b-3f747f4f88ae,55,Female,Premium,22.99,41,Asia,TV,17.99,Crypto,4,0.55,Sci-Fi,0
 20110ea7-3f75-7288-e1ae-de140a4a3f4d,62,Female,Standard,28.53,36,Asia,TV,13.99,Crypto,5,0.77,Sci-Fi,0
 1e9a732d-928e-9afd-2c75-75d7c6806406,27,Other,Premium,0.96,32,Asia,Tablet,17.99,PayPal,4,0.03,Drama,1
 13e2c09f-b020-6440-0754-98813db4bbed,20,Male,Basic,3.78,13,Africa,Laptop,8.99,Gift Card,5,0.27,Horror,1
 7eb9c296-3c7e-caf3-1edd-ee52d9706047,39,Male,Standard,7.63,50,South America,Mobile,13.99,Credit Card,4,0.15,Sci-Fi,0
-5dcf23d7-7acc-f1ff-d581-a4a7356f09d0,22,Female,Basic,1.84,2,Europe,Mobile,8.99,Gift Card,5,0.61,Horror,1
+5dcf23d7-7acc-f1ff-d581-a4a7356f09d0,22,Female,Basic,1.84,2,Europe,Mobile,8.99,Gift Card,5,0.61,Horror,0
 df2d9266-d333-e0c6-e155-632de6766492,29,Male,Standard,7.39,51,Africa,Tablet,13.99,PayPal,1,0.14,Action,1
 328a84be-bc07-ef64-b78b-9546ee9c5d02,31,Female,Standard,3.8,18,Europe,Desktop,13.99,Gift Card,4,0.2,Romance,1
 879fdb75-beaf-965d-05df-eba83ed2f15f,25,Male,Basic,2.35,10,North America,Tablet,8.99,Credit Card,1,0.21,Drama,1
 0d8f9eb6-3563-dc14-4b7b-87fd9911a215,26,Other,Basic,6.95,19,South America,Laptop,8.99,Credit Card,3,0.35,Horror,0
-1f690f5b-e520-6c43-f96d-2bccb3eb8d7e,67,Other,Basic,16.33,46,Europe,Desktop,8.99,Debit Card,4,0.35,Horror,0
+1f690f5b-e520-6c43-f96d-2bccb3eb8d7e,67,Other,Basic,16.33,46,Europe,Desktop,8.99,Debit Card,4,0.35,Horror,1
 2ed400c0-38b2-2cc6-048a-d3a558c7c096,22,Male,Basic,9.04,59,North America,Desktop,8.99,Debit Card,2,0.15,Documentary,1
 bb40b882-0985-7c8a-8929-a0c65dcaedcb,31,Male,Premium,8.65,46,South America,Tablet,17.99,Crypto,3,0.18,Sci-Fi,1
 a717b974-1d9c-16d9-501e-0e05679c9970,57,Female,Basic,16.77,13,Oceania,TV,8.99,Credit Card,2,1.2,Action,0
 8aa1e6af-e846-6f9b-75d0-1b686e93d8eb,29,Other,Standard,14.53,7,Asia,Mobile,13.99,PayPal,3,1.82,Sci-Fi,0
 3b75e110-2174-6e14-49c5-7777ed4ce19b,30,Female,Premium,1.63,1,South America,Tablet,17.99,Crypto,2,0.82,Sci-Fi,0
-6a02f968-4f87-c9c6-ef28-efa479b9656d,34,Other,Basic,15.38,52,South America,Mobile,8.99,Debit Card,4,0.29,Horror,0
+6a02f968-4f87-c9c6-ef28-efa479b9656d,34,Other,Basic,15.38,52,South America,Mobile,8.99,Debit Card,4,0.29,Horror,1
 32959049-022b-fcbf-58fd-a07d2ea70cd7,57,Other,Basic,7.98,54,Oceania,Mobile,8.99,Crypto,2,0.15,Romance,1
 67bd5934-d00b-acc3-2123-69b4b52d6c89,65,Male,Standard,8.18,44,Africa,Laptop,13.99,Gift Card,3,0.18,Horror,1
 caff82f3-de51-70b9-53e4-46ed470997b5,33,Female,Basic,5.32,30,Asia,TV,8.99,Debit Card,3,0.17,Sci-Fi,0
@@ -408,11 +408,11 @@ b88d93ea-4be5-f8e6-7c4c-04e9efb31ffe,69,Other,Basic,7.21,5,Europe,TV,8.99,Credit
 0f23472e-17d4-9dff-8cea-294d91a59447,31,Female,Standard,5.2,41,Asia,TV,13.99,Crypto,5,0.12,Sci-Fi,1
 51989965-f7a8-4b01-8667-69650fad7924,21,Female,Basic,1.11,50,Oceania,Laptop,8.99,Crypto,2,0.02,Comedy,1
 67d429cd-be30-16c7-6f49-eca170a5cacd,24,Other,Basic,12.6,16,North America,TV,8.99,Credit Card,4,0.74,Sci-Fi,0
-3f153a2a-e917-7f42-b47e-c3e101fdb1f0,60,Male,Premium,0.77,4,Asia,Laptop,17.99,Crypto,1,0.15,Sci-Fi,0
+3f153a2a-e917-7f42-b47e-c3e101fdb1f0,60,Male,Premium,0.77,4,Asia,Laptop,17.99,Crypto,1,0.15,Sci-Fi,1
 7a262c45-eeaa-883c-2ec1-a21dabf082ba,52,Female,Basic,12.42,10,Africa,Mobile,8.99,Debit Card,4,1.13,Drama,0
 085128a9-a58a-3a2f-d003-8b9db580dac1,39,Other,Standard,58.8,34,Oceania,Mobile,13.99,Crypto,2,1.68,Comedy,0
 fdc11a4c-3f7a-020d-5d82-7338ab231597,51,Male,Basic,4.93,56,North America,Tablet,8.99,Gift Card,1,0.09,Documentary,1
-16f46984-ba38-5659-b3e0-238e4ddebaa8,48,Female,Basic,9.09,54,Asia,TV,8.99,Debit Card,4,0.17,Romance,0
+16f46984-ba38-5659-b3e0-238e4ddebaa8,48,Female,Basic,9.09,54,Asia,TV,8.99,Debit Card,4,0.17,Romance,1
 4a2f50f3-e8e3-04e3-7cc4-c0ae99047752,34,Male,Premium,3.41,6,Oceania,TV,17.99,Credit Card,4,0.49,Action,0
 87841c66-d855-79f3-b0ac-8e548bc4ad73,37,Male,Premium,20.35,37,North America,Tablet,17.99,Crypto,5,0.54,Action,0
 23a570fd-c228-5f66-0b2a-b4c956d05b34,24,Other,Basic,0.46,50,North America,Mobile,8.99,Crypto,5,0.01,Horror,1
@@ -433,7 +433,7 @@ a33f472a-f725-91a2-eb65-87f24d98c8a0,28,Other,Basic,5.5,9,South America,Desktop,
 39099d50-24d7-271d-975f-4543fd52b093,24,Female,Premium,35.47,9,Oceania,Laptop,17.99,Crypto,4,3.55,Comedy,0
 b7b1d444-7f50-3cbf-615e-8c5f4ce19020,53,Other,Premium,1.33,16,Oceania,TV,17.99,Debit Card,1,0.08,Action,1
 b90acfa5-91d6-9fc6-5757-bae39f620926,59,Female,Standard,3.75,50,Asia,Desktop,13.99,PayPal,5,0.07,Comedy,1
-051fd7ce-f85c-2316-c3bd-7bee882ca58e,31,Female,Basic,15.21,56,Oceania,Mobile,8.99,Credit Card,5,0.27,Romance,0
+051fd7ce-f85c-2316-c3bd-7bee882ca58e,31,Female,Basic,15.21,56,Oceania,Mobile,8.99,Credit Card,5,0.27,Romance,1
 35b67729-9baf-eec7-eda3-50cfebaeca9d,59,Other,Standard,10.63,11,Asia,Mobile,13.99,Crypto,3,0.89,Drama,0
 5cd3eb72-a137-529b-27ef-2ec351c59f17,26,Other,Standard,0.21,57,Africa,Laptop,13.99,PayPal,1,0.0,Sci-Fi,1
 1e7de702-b376-3d94-a9a0-04d61d53cf83,41,Male,Basic,2.63,5,Africa,Mobile,8.99,Credit Card,1,0.44,Drama,1
@@ -449,7 +449,7 @@ a85d9b7e-1982-4f73-202d-494e1c32ba9a,66,Female,Premium,0.46,8,South America,Mobi
 57fd1ce4-2053-63bf-e0b6-c62d5092c7cb,35,Male,Standard,12.52,26,Africa,Mobile,13.99,Credit Card,5,0.46,Drama,0
 d3e5ecc9-8e64-c9fd-e3de-309bc24be6af,54,Other,Basic,15.97,47,Europe,Desktop,8.99,Gift Card,3,0.33,Action,1
 025bf050-cbc0-eda6-80ca-118074c129c4,24,Other,Premium,2.85,51,North America,TV,17.99,Credit Card,1,0.05,Romance,1
-9a95410f-c24a-faa1-75aa-dc96b8d07df4,28,Other,Basic,1.09,26,Asia,Tablet,8.99,PayPal,4,0.04,Romance,0
+9a95410f-c24a-faa1-75aa-dc96b8d07df4,28,Other,Basic,1.09,26,Asia,Tablet,8.99,PayPal,4,0.04,Romance,1
 76d0bffd-db18-1868-a19a-6a86a8e5885e,67,Female,Basic,10.33,2,South America,Desktop,8.99,Debit Card,3,3.44,Comedy,0
 eb0f640c-2a16-f315-93f9-e3170a2c60f1,67,Other,Standard,4.27,18,Europe,Laptop,13.99,Gift Card,2,0.22,Comedy,1
 c30be469-6617-f814-e952-2346139d02e9,67,Female,Premium,8.23,14,Europe,TV,17.99,Crypto,3,0.55,Sci-Fi,0
@@ -461,7 +461,7 @@ f8d9c0a2-7dae-61ca-9ce6-5d9119b0a063,48,Male,Premium,0.54,19,Europe,Desktop,17.9
 9bd4b487-a6f7-7f97-bde0-75b05aa645c9,30,Other,Standard,7.83,42,Asia,Laptop,13.99,PayPal,3,0.18,Comedy,1
 c956c314-ae65-d85d-cf0f-2ebcec93977c,19,Other,Basic,0.13,6,Asia,TV,8.99,PayPal,5,0.02,Drama,1
 277a4475-bc14-73ea-8633-52f7160cbee7,48,Male,Premium,9.85,30,South America,TV,17.99,Credit Card,5,0.32,Drama,0
-ad72610d-e5c3-7798-e4c2-3d22472871ae,70,Female,Basic,14.74,33,North America,Tablet,8.99,Debit Card,4,0.43,Drama,0
+ad72610d-e5c3-7798-e4c2-3d22472871ae,70,Female,Basic,14.74,33,North America,Tablet,8.99,Debit Card,4,0.43,Drama,1
 b82abc3f-235f-2713-1d71-77a6641e1358,30,Male,Basic,31.89,33,South America,Tablet,8.99,Crypto,4,0.94,Drama,0
 396aeced-8158-3b91-bf0c-e319819e2471,21,Other,Standard,2.04,10,Europe,Tablet,13.99,Debit Card,5,0.19,Romance,0
 f49ae2d5-c5d2-b44e-790d-38abd3cfebb3,30,Other,Standard,17.6,29,Africa,Mobile,13.99,Crypto,3,0.59,Action,0
@@ -508,7 +508,7 @@ adaed1a8-372f-31b8-f9a4-7e685bfcfd4d,57,Female,Premium,18.57,27,Europe,Tablet,17
 c3636627-d6b2-e060-27d9-46c4166b32e1,50,Other,Standard,23.11,41,Europe,Mobile,13.99,Credit Card,3,0.55,Horror,0
 52003236-dcf0-bb64-8fd8-f3747f31b088,41,Female,Standard,14.45,27,Oceania,Desktop,13.99,PayPal,1,0.52,Documentary,0
 94c94965-02f1-c59d-84f1-cda62ac1f702,61,Female,Standard,0.45,18,Oceania,Mobile,13.99,Crypto,1,0.02,Sci-Fi,1
-fbcfcd03-ef70-02b1-0d33-3ace9a36e4f2,24,Female,Basic,15.48,18,Europe,TV,8.99,PayPal,1,0.81,Drama,1
+fbcfcd03-ef70-02b1-0d33-3ace9a36e4f2,24,Female,Basic,15.48,18,Europe,TV,8.99,PayPal,1,0.81,Drama,0
 3757cc87-2cce-d566-e405-0a30cb22a6d7,34,Male,Premium,4.94,15,Europe,Tablet,17.99,Gift Card,4,0.31,Horror,1
 7dbf491e-e30e-b03a-3e69-c9790379c88b,40,Male,Premium,17.37,34,Europe,Mobile,17.99,PayPal,5,0.5,Comedy,0
 d56a5791-7bc3-c23e-c789-9e3ec7b33235,70,Female,Premium,1.12,59,Europe,TV,17.99,Gift Card,3,0.02,Drama,1
@@ -533,7 +533,7 @@ d1d827b6-b0cd-b2d5-d68e-9973214f6ad5,33,Other,Basic,2.38,1,South America,TV,8.99
 487c4930-56fb-e8b2-1bd2-8caed1f6f3ce,39,Other,Standard,36.35,42,North America,Desktop,13.99,Debit Card,4,0.85,Sci-Fi,0
 bdf81702-8cc4-c9af-9429-74879d171bd6,69,Female,Standard,10.75,20,Africa,Laptop,13.99,PayPal,5,0.51,Comedy,0
 4755e2d5-d1ce-075b-d7a2-6d9093a73012,65,Female,Standard,11.13,23,South America,Laptop,13.99,Credit Card,1,0.46,Comedy,0
-44d6ac1a-3dc1-5718-4a68-4ca348f1f497,69,Other,Basic,9.35,21,Africa,TV,8.99,Crypto,2,0.42,Drama,0
+44d6ac1a-3dc1-5718-4a68-4ca348f1f497,69,Other,Basic,9.35,21,Africa,TV,8.99,Crypto,2,0.42,Drama,1
 d27027eb-a69b-3503-4517-3ed7477d4dd7,35,Other,Basic,1.41,9,Asia,Laptop,8.99,Crypto,2,0.14,Sci-Fi,1
 c6318427-d3ff-9630-9f68-4cd2e22d1dd1,69,Other,Basic,5.72,24,North America,Laptop,8.99,Debit Card,5,0.23,Horror,0
 5a38f5d1-5119-125b-5ff3-ceceef164a1b,51,Female,Premium,8.22,0,Europe,Desktop,17.99,Gift Card,4,8.22,Romance,0
@@ -544,20 +544,20 @@ c6318427-d3ff-9630-9f68-4cd2e22d1dd1,69,Other,Basic,5.72,24,North America,Laptop
 6bdf1f28-69a1-210f-67c2-30bb1a95f899,67,Other,Premium,11.29,32,South America,Desktop,17.99,PayPal,1,0.34,Documentary,1
 a88ff9bc-1e84-7d56-1c47-358259abf94b,70,Other,Standard,2.03,28,Africa,TV,13.99,Gift Card,5,0.07,Documentary,1
 7690dd9f-3758-cb29-e618-8811fe0b1cc2,50,Male,Standard,9.96,60,Asia,Laptop,13.99,Crypto,1,0.16,Drama,1
-9c18be35-3d77-2cf1-a563-cf48a3186e5e,21,Female,Basic,19.9,19,South America,Mobile,8.99,Crypto,1,0.99,Horror,1
+9c18be35-3d77-2cf1-a563-cf48a3186e5e,21,Female,Basic,19.9,19,South America,Mobile,8.99,Crypto,1,0.99,Horror,0
 a5326ac4-032c-5060-272a-98342247ce4a,36,Male,Premium,10.44,25,South America,Desktop,17.99,Gift Card,4,0.4,Horror,0
 21cecdc6-2096-ca2c-4312-9f7563238250,23,Female,Premium,17.13,46,South America,Desktop,17.99,Debit Card,5,0.36,Action,0
 c1613066-3917-59d2-ce28-b7a2efe85715,69,Male,Standard,12.47,7,Asia,Tablet,13.99,Gift Card,2,1.56,Sci-Fi,0
 1fb027b2-bdb6-d7d1-5948-6fa6c93c170e,70,Female,Premium,16.66,10,North America,TV,17.99,Gift Card,3,1.51,Horror,0
 b335c582-09ac-a889-67d0-b2071baa3ac4,24,Female,Basic,12.49,21,North America,Tablet,8.99,Debit Card,3,0.57,Horror,0
-ad429b25-b266-dd56-7cfb-b951a77152e0,47,Other,Basic,14.13,55,North America,Mobile,8.99,Debit Card,5,0.25,Drama,0
+ad429b25-b266-dd56-7cfb-b951a77152e0,47,Other,Basic,14.13,55,North America,Mobile,8.99,Debit Card,5,0.25,Drama,1
 baac98f1-9fd6-2bc3-e43a-e65aaa071fa4,49,Male,Basic,9.52,46,Asia,Laptop,8.99,PayPal,1,0.2,Drama,1
 adfd70a6-edb1-105c-b48b-9c41a76ce022,37,Other,Premium,27.97,5,Asia,Desktop,17.99,PayPal,1,4.66,Documentary,0
 2990c974-1ac1-5e98-1b79-c8b80b794234,42,Male,Premium,9.72,0,Asia,Mobile,17.99,Gift Card,4,9.72,Drama,0
 557913a4-824b-15e1-31c9-3cc53b1712e1,67,Male,Basic,9.16,43,Asia,Mobile,8.99,Credit Card,1,0.21,Sci-Fi,1
 90f1efcb-ee03-b97e-821e-4ffeacd89db0,27,Female,Standard,3.86,27,Asia,Laptop,13.99,PayPal,3,0.14,Action,1
 92dbe775-672b-1bba-0c70-d9f0b60dd757,66,Other,Standard,0.38,37,Asia,Laptop,13.99,PayPal,5,0.01,Sci-Fi,1
-0df53903-1f09-5027-1dcd-e2bab14dc26d,41,Female,Basic,6.86,42,Oceania,TV,8.99,Credit Card,4,0.16,Comedy,0
+0df53903-1f09-5027-1dcd-e2bab14dc26d,41,Female,Basic,6.86,42,Oceania,TV,8.99,Credit Card,4,0.16,Comedy,1
 e4203708-0275-de80-69e2-95e7b2a976b1,64,Other,Premium,4.45,18,Europe,Mobile,17.99,Credit Card,4,0.23,Drama,0
 9a9a28f0-b9bd-28af-3083-841075b6300e,66,Other,Standard,2.75,37,Europe,Laptop,13.99,PayPal,4,0.07,Horror,1
 06890fcb-e061-07ec-63e9-4489ecd88234,19,Male,Premium,17.74,43,Europe,Laptop,17.99,Debit Card,2,0.4,Sci-Fi,1
@@ -570,7 +570,7 @@ dbdb76dd-9055-a58f-9661-96a4919e01cb,30,Female,Premium,31.25,38,North America,De
 c61c6349-f827-c895-6176-cba2470540b0,55,Other,Premium,3.89,40,Europe,Laptop,17.99,Gift Card,5,0.09,Action,1
 5e5280bc-d1da-618b-717d-f819d7d6b94d,54,Male,Standard,2.24,33,South America,Desktop,13.99,Credit Card,4,0.07,Horror,1
 9fcdda8b-4637-6644-464a-b17a68a797e2,20,Female,Premium,9.96,0,South America,Desktop,17.99,Crypto,5,9.96,Sci-Fi,0
-917ba343-e71b-78e1-5370-e1f97d813c23,61,Male,Basic,9.17,38,North America,Tablet,8.99,PayPal,5,0.24,Drama,0
+917ba343-e71b-78e1-5370-e1f97d813c23,61,Male,Basic,9.17,38,North America,Tablet,8.99,PayPal,5,0.24,Drama,1
 5a2352e8-5d76-8bbe-f768-06642700f8b2,69,Female,Standard,24.61,13,Europe,TV,13.99,Crypto,5,1.76,Comedy,0
 baf7a01e-847e-4076-37cd-3e5f5e23c365,53,Female,Premium,3.65,4,North America,Laptop,17.99,Debit Card,5,0.73,Action,0
 61ca8fd1-4a00-f652-3c6d-0994bd9ea6b7,47,Other,Basic,22.44,20,Europe,Mobile,8.99,PayPal,3,1.07,Comedy,0
@@ -617,14 +617,14 @@ f278dd3d-c262-9b80-37b8-7ffd805e638f,43,Other,Standard,8.8,38,Europe,Desktop,13.
 b94f0324-fde0-4c96-fe26-4dbd67fbf8f1,28,Male,Premium,6.43,38,North America,TV,17.99,PayPal,3,0.16,Action,1
 cc41d169-0adf-e32b-c4c1-cc4058da49c6,29,Male,Basic,12.9,2,Europe,Desktop,8.99,Crypto,4,4.3,Romance,0
 843a3da8-2134-3264-0d68-598f83aaa63b,32,Other,Basic,13.31,1,Africa,Laptop,8.99,Crypto,3,6.66,Action,0
-278f7090-091b-8183-02b0-ae292215c830,44,Other,Premium,2.15,5,Europe,Mobile,17.99,Gift Card,2,0.36,Sci-Fi,0
+278f7090-091b-8183-02b0-ae292215c830,44,Other,Premium,2.15,5,Europe,Mobile,17.99,Gift Card,2,0.36,Sci-Fi,1
 dcba19ce-2a1d-f971-ffec-70222e5c0096,39,Female,Basic,18.15,11,Oceania,Desktop,8.99,Gift Card,3,1.51,Action,0
 c1acb57f-b565-52c5-517e-9326258460d0,26,Male,Premium,6.96,12,North America,Laptop,17.99,Gift Card,3,0.54,Comedy,0
 822db7e8-e720-6de3-a2c6-632725bd727c,58,Other,Basic,8.7,44,Oceania,Laptop,8.99,Crypto,4,0.19,Romance,1
 0c679159-9762-1bea-eb70-59e576d869e5,48,Male,Basic,26.91,35,North America,Tablet,8.99,Gift Card,2,0.75,Sci-Fi,0
 50d163dd-41d3-1b7d-fa01-2005b0c6091c,46,Female,Standard,3.34,11,Africa,Mobile,13.99,Credit Card,1,0.28,Horror,1
-dfbee438-b87f-5a5d-375a-0a850f4bedbe,20,Other,Basic,6.99,30,Oceania,Desktop,8.99,Gift Card,2,0.23,Drama,0
-9e9e8e3b-1a66-778f-bb75-2d7b5911f02f,47,Male,Premium,2.71,28,Oceania,Tablet,17.99,PayPal,5,0.09,Action,1
+dfbee438-b87f-5a5d-375a-0a850f4bedbe,20,Other,Basic,6.99,30,Oceania,Desktop,8.99,Gift Card,2,0.23,Drama,1
+9e9e8e3b-1a66-778f-bb75-2d7b5911f02f,47,Male,Premium,2.71,28,Oceania,Tablet,17.99,PayPal,5,0.09,Action,0
 b0cfda3e-05b6-74dc-a335-2a7b1ca95aa5,49,Female,Standard,3.58,34,South America,Mobile,13.99,PayPal,5,0.1,Romance,1
 b562bb59-6a81-e320-4932-9c46a7a1f2d1,43,Other,Basic,21.21,37,Europe,Laptop,8.99,Gift Card,2,0.56,Horror,0
 0619e7e0-0517-bf83-6c5c-9ca56fea875b,32,Other,Basic,13.74,43,Europe,Tablet,8.99,PayPal,3,0.31,Sci-Fi,1
@@ -634,13 +634,13 @@ b562bb59-6a81-e320-4932-9c46a7a1f2d1,43,Other,Basic,21.21,37,Europe,Laptop,8.99,
 1f010b94-6077-a41c-9982-81f31c72dd5a,53,Other,Premium,9.4,57,Africa,TV,17.99,PayPal,4,0.16,Drama,0
 d3c874f2-8bea-afce-be92-821c11267e67,44,Male,Standard,0.65,26,Africa,Laptop,13.99,Credit Card,2,0.02,Romance,1
 ebd44522-5b24-43cf-0e0a-4e5667c49d50,29,Female,Basic,0.94,0,North America,TV,8.99,Debit Card,2,0.94,Documentary,1
-5d4e59c8-ca6a-7d9f-7e71-eb02ec6cd212,46,Female,Basic,9.17,56,North America,Laptop,8.99,PayPal,5,0.16,Horror,0
+5d4e59c8-ca6a-7d9f-7e71-eb02ec6cd212,46,Female,Basic,9.17,56,North America,Laptop,8.99,PayPal,5,0.16,Horror,1
 f731f606-7737-3422-4d8c-3c6e6163a768,49,Male,Premium,8.31,1,South America,Tablet,17.99,PayPal,2,4.16,Horror,0
 fbcbae5a-9b42-b1ea-3819-5d906bde44b6,18,Female,Premium,23.29,20,Africa,Mobile,17.99,Credit Card,5,1.11,Action,0
 9553c62c-775c-6938-8c38-6540b9c02a4c,43,Male,Standard,13.39,8,Oceania,Mobile,13.99,Debit Card,4,1.49,Sci-Fi,0
 7031c5b9-f281-7b0b-8c4e-e3122cdd32a4,58,Male,Standard,13.23,56,South America,Laptop,13.99,Credit Card,4,0.23,Sci-Fi,0
 1e60da22-acd4-7df2-7ded-ff0643eb6aa4,28,Other,Standard,20.07,20,South America,Mobile,13.99,Crypto,5,0.96,Horror,0
-14171e66-8079-65c1-cf42-14e8e89f3861,55,Male,Basic,1.08,15,Asia,Mobile,8.99,Credit Card,5,0.07,Action,0
+14171e66-8079-65c1-cf42-14e8e89f3861,55,Male,Basic,1.08,15,Asia,Mobile,8.99,Credit Card,5,0.07,Action,1
 7f526d9d-9720-b2c7-6a34-d4779d905a7d,67,Male,Standard,16.53,47,Europe,Tablet,13.99,Crypto,1,0.34,Sci-Fi,1
 9355d960-ba92-d3b5-0a8e-88f750ce3842,22,Male,Standard,13.13,27,Europe,Desktop,13.99,Crypto,5,0.47,Romance,0
 b6b5f846-3d9b-68b4-87a2-9c5f7c96d53b,65,Other,Basic,24.08,21,South America,Desktop,8.99,PayPal,2,1.09,Horror,0
@@ -662,7 +662,7 @@ ac256b6c-60b4-952b-3aaf-2c31994587e0,26,Male,Standard,9.25,4,South America,Lapto
 4416b948-1ff6-8858-2367-a39903ae0de9,28,Male,Standard,33.13,31,Asia,Tablet,13.99,Crypto,5,1.04,Comedy,0
 a52d2fd6-8cdf-252f-8081-56e2dbbde5b9,59,Male,Premium,44.42,20,Oceania,Desktop,17.99,Debit Card,1,2.12,Documentary,0
 d0f698d3-a55c-51ee-ef6f-d10d5d3b608d,25,Male,Standard,0.11,28,North America,TV,13.99,Gift Card,2,0.0,Drama,1
-40050c08-a9bb-8d26-5f12-2a55c5bf22f6,52,Other,Standard,5.04,49,South America,Mobile,13.99,Debit Card,4,0.1,Horror,0
+40050c08-a9bb-8d26-5f12-2a55c5bf22f6,52,Other,Standard,5.04,49,South America,Mobile,13.99,Debit Card,4,0.1,Horror,1
 1102c5a6-c33f-5596-3524-cd15c0937d46,54,Female,Premium,5.85,1,North America,TV,17.99,Gift Card,4,2.92,Horror,0
 0eec9003-bd8e-6deb-9411-d567f27a96d3,63,Female,Standard,7.2,16,South America,Mobile,13.99,PayPal,3,0.42,Drama,0
 86c9b40c-6fbb-37f0-faf1-268ae843a8a5,54,Male,Premium,28.85,38,North America,Laptop,17.99,Debit Card,5,0.74,Documentary,0
@@ -674,7 +674,7 @@ e3d4a075-e662-f360-5d5e-ae99eeb4e272,50,Female,Standard,14.69,53,Europe,Laptop,1
 688dd936-585e-9daf-843e-2ccac9aa0785,38,Male,Premium,34.75,47,Oceania,Tablet,17.99,Crypto,2,0.72,Drama,0
 03ee2db6-9670-2a74-a3e5-4e8cbbcb6d25,48,Male,Premium,1.04,51,South America,Laptop,17.99,Gift Card,3,0.02,Drama,1
 bd395697-425f-6d3c-e7eb-67de4e81fe51,49,Male,Basic,2.15,55,Oceania,Desktop,8.99,Gift Card,5,0.04,Comedy,1
-bc24c02d-c8c5-0326-cce7-a503667dd741,18,Other,Basic,6.76,38,South America,Tablet,8.99,PayPal,4,0.17,Romance,0
+bc24c02d-c8c5-0326-cce7-a503667dd741,18,Other,Basic,6.76,38,South America,Tablet,8.99,PayPal,4,0.17,Romance,1
 658fd43d-e66d-7967-269d-5b05ed240a3b,26,Male,Basic,1.65,31,Oceania,Laptop,8.99,Gift Card,2,0.05,Comedy,1
 089c00e0-2acb-5241-adae-3ee720369fc8,43,Female,Basic,5.14,50,Africa,TV,8.99,Gift Card,4,0.1,Action,1
 bb069714-c99a-da5c-5e97-1b083b4be561,65,Female,Standard,14.33,28,Africa,Desktop,13.99,Crypto,1,0.49,Documentary,0
@@ -689,7 +689,7 @@ b8acc1df-f105-b4f5-1948-9b20591d9bc1,20,Other,Basic,0.15,9,Europe,Laptop,8.99,Cr
 b885ad59-9b6f-6257-8797-2f5e16c004d2,51,Male,Premium,0.26,30,Oceania,Desktop,17.99,Gift Card,3,0.01,Action,1
 3ac09906-27ac-ada4-fa45-cc86175ab8ba,69,Other,Basic,31.2,15,Europe,Mobile,8.99,Credit Card,1,1.95,Drama,0
 dda07eba-edb1-4949-593a-7d733723a105,69,Other,Premium,0.35,58,Africa,Tablet,17.99,Crypto,3,0.01,Action,1
-ee80d879-110a-c469-0cad-f3cf4a4788b7,66,Other,Standard,2.43,5,Europe,Mobile,13.99,Crypto,2,0.4,Action,0
+ee80d879-110a-c469-0cad-f3cf4a4788b7,66,Other,Standard,2.43,5,Europe,Mobile,13.99,Crypto,2,0.4,Action,1
 60729f5f-1d43-93e9-cf69-88803f4ed94e,40,Female,Basic,1.2,29,Asia,Mobile,8.99,Crypto,1,0.04,Drama,1
 6d218aa3-36c5-7c75-7cca-1ef6d3e4b0e1,40,Female,Premium,12.39,13,Oceania,Laptop,17.99,Crypto,2,0.88,Drama,0
 0bfe7402-27f4-4540-013b-96675a365fae,52,Other,Premium,19.54,4,Africa,Desktop,17.99,Gift Card,3,3.91,Romance,0
@@ -726,7 +726,7 @@ a0b76221-92b1-e4fa-bff7-5bb8bffeff8e,58,Male,Standard,7.6,11,Asia,Tablet,13.99,G
 aae82e29-40fa-e9ee-fafa-5839483737a7,67,Other,Basic,1.94,16,North America,Mobile,8.99,Crypto,2,0.11,Horror,1
 f34d4730-b13a-8872-5c4c-660629a3fdb2,50,Female,Basic,26.35,13,South America,Tablet,8.99,Credit Card,3,1.88,Drama,0
 6357ead5-b40d-866e-cef3-24d1385d4431,50,Female,Basic,2.51,13,Oceania,Laptop,8.99,Gift Card,3,0.18,Romance,1
-7bde850c-e9f6-280e-cb86-fc0821ae82ec,67,Other,Basic,6.34,23,Africa,TV,8.99,Crypto,3,0.26,Sci-Fi,0
+7bde850c-e9f6-280e-cb86-fc0821ae82ec,67,Other,Basic,6.34,23,Africa,TV,8.99,Crypto,3,0.26,Sci-Fi,1
 f163968b-9074-f25d-455c-1d3f41fc73d6,41,Female,Standard,24.67,23,South America,TV,13.99,Gift Card,4,1.03,Drama,0
 50c3d574-218a-1b6f-43f7-d944bd2d2d11,27,Other,Basic,43.37,57,Oceania,TV,8.99,Crypto,5,0.75,Horror,0
 34e5b694-a910-6f8e-6baa-bad1d428a616,42,Male,Standard,3.53,60,Europe,Mobile,13.99,Gift Card,3,0.06,Action,1
@@ -745,7 +745,7 @@ a524829c-6c71-b96d-130d-f7a30670723c,18,Male,Premium,36.19,51,North America,Lapt
 3f4b1144-fd98-8a16-8faf-469c1a4267f5,37,Female,Premium,9.34,30,South America,TV,17.99,Debit Card,4,0.3,Documentary,0
 b7f0e7e5-ab5b-0891-6619-98224938a275,23,Male,Standard,13.14,18,Europe,Mobile,13.99,Gift Card,4,0.69,Romance,0
 e95ad36e-5b0c-b4c6-744b-1347158b3c7d,27,Female,Premium,4.61,24,North America,Mobile,17.99,PayPal,2,0.18,Comedy,1
-f5639f7e-3c7b-cbd8-6357-4af2edf06ecf,30,Male,Basic,4.29,7,Oceania,Desktop,8.99,Debit Card,5,0.54,Sci-Fi,0
+f5639f7e-3c7b-cbd8-6357-4af2edf06ecf,30,Male,Basic,4.29,7,Oceania,Desktop,8.99,Debit Card,5,0.54,Sci-Fi,1
 1e62984e-88e6-e105-3f72-f69b2c68447d,63,Male,Standard,0.57,12,Europe,Mobile,13.99,Crypto,4,0.04,Horror,1
 e3dc98ef-86ab-4709-e436-3da3f30b1063,41,Female,Standard,3.45,50,Europe,Desktop,13.99,Crypto,3,0.07,Comedy,1
 ef39eb83-9164-b35e-35de-ff13d9f380cc,60,Male,Standard,35.11,12,Oceania,TV,13.99,Gift Card,5,2.7,Documentary,0
@@ -764,14 +764,14 @@ eb7ea61b-7b77-5e35-30b3-d7b721727039,42,Male,Standard,6.43,33,Asia,Desktop,13.99
 e14e39c1-46d1-06c3-858a-05180f986dae,56,Female,Standard,2.99,32,Asia,Tablet,13.99,Debit Card,4,0.09,Sci-Fi,1
 d61229f9-b0a3-a450-354f-52d0ec9a67aa,62,Male,Premium,13.68,34,South America,Laptop,17.99,PayPal,4,0.39,Romance,0
 42799ee0-eb59-7ce1-e14d-3b38321b3bed,43,Male,Standard,6.02,1,North America,Mobile,13.99,Credit Card,3,3.01,Documentary,0
-e71ade7a-2e8e-2d69-1a86-2303036ec7e1,49,Female,Basic,7.01,40,Asia,Tablet,8.99,Debit Card,4,0.17,Documentary,0
+e71ade7a-2e8e-2d69-1a86-2303036ec7e1,49,Female,Basic,7.01,40,Asia,Tablet,8.99,Debit Card,4,0.17,Documentary,1
 73859d0a-db0d-a5be-0c5b-3bf3eac0d936,29,Other,Premium,12.77,24,Europe,Desktop,17.99,Credit Card,2,0.51,Documentary,0
 030f7e05-1836-3690-e809-bfe3f2a21e48,59,Male,Premium,33.5,45,Europe,Tablet,17.99,Credit Card,3,0.73,Romance,0
 486180af-eebf-6135-9af3-1357aa98597f,52,Male,Basic,12.94,1,Oceania,Mobile,8.99,Debit Card,4,6.47,Documentary,0
 d868ac7c-447c-a2a0-daaf-d81a65089206,27,Other,Basic,10.87,6,Europe,Tablet,8.99,Crypto,3,1.55,Action,0
 a4ae9447-7497-674f-90e5-adbdecccfc62,40,Male,Basic,16.34,45,Asia,Tablet,8.99,Gift Card,5,0.36,Romance,1
 2e2469c7-99e2-5c3a-95db-8d021a2a92b7,62,Other,Standard,2.49,4,Europe,Tablet,13.99,Credit Card,5,0.5,Action,0
-055e097f-e850-ad39-2c0e-67a55b761f97,55,Female,Basic,14.46,51,Asia,Mobile,8.99,Debit Card,5,0.28,Action,0
+055e097f-e850-ad39-2c0e-67a55b761f97,55,Female,Basic,14.46,51,Asia,Mobile,8.99,Debit Card,5,0.28,Action,1
 42aa7767-063c-f5d3-1aa7-dce44c557aed,31,Female,Premium,8.54,36,Africa,Tablet,17.99,Gift Card,1,0.23,Action,1
 d875c454-7ddf-fb2c-bb0e-cd669b0c2b3a,62,Female,Standard,2.58,22,Oceania,Desktop,13.99,Debit Card,2,0.11,Sci-Fi,1
 60ff097a-1591-af45-95db-51ef24cf5e57,40,Male,Standard,28.35,2,Oceania,TV,13.99,PayPal,1,9.45,Drama,0
@@ -779,7 +779,7 @@ d875c454-7ddf-fb2c-bb0e-cd669b0c2b3a,62,Female,Standard,2.58,22,Oceania,Desktop,
 2fe1225d-1e3e-be78-2bf8-40de1e2cfd0c,50,Female,Premium,14.32,3,Oceania,Mobile,17.99,Crypto,3,3.58,Sci-Fi,0
 6cb0412a-a1e5-b033-edc3-ee2cd66ee03f,27,Female,Premium,1.86,26,North America,Mobile,17.99,Gift Card,2,0.07,Romance,1
 87f33f08-e692-abc5-7b09-1ea6c9358f21,35,Male,Premium,7.59,10,Africa,Tablet,17.99,Crypto,4,0.69,Documentary,0
-5c2a5acb-d845-3618-a635-b7318e5d8aa2,66,Other,Basic,0.94,21,Africa,Desktop,8.99,Credit Card,4,0.04,Drama,0
+5c2a5acb-d845-3618-a635-b7318e5d8aa2,66,Other,Basic,0.94,21,Africa,Desktop,8.99,Credit Card,4,0.04,Drama,1
 176326cd-623f-c715-e678-7200b69feab3,61,Female,Standard,6.49,44,Asia,Desktop,13.99,Credit Card,5,0.14,Documentary,0
 6c2813d6-8044-c62d-7490-62a99edde1a1,23,Male,Standard,2.38,50,Asia,Desktop,13.99,PayPal,3,0.05,Documentary,1
 da010b0b-f3a3-1d59-d67b-02010d0bc913,49,Other,Standard,23.41,19,South America,Desktop,13.99,Gift Card,4,1.17,Romance,0
@@ -800,7 +800,7 @@ a256e943-e83a-1ade-cff1-f50b5473b7aa,65,Other,Basic,0.91,2,South America,Laptop,
 3a17b5ab-8464-9ab8-73ce-b5a160eb071c,42,Male,Standard,1.17,37,Oceania,Mobile,13.99,Debit Card,5,0.03,Horror,1
 1f9bbc50-fb5e-f950-ddc3-9d42973b0a78,43,Female,Premium,0.69,23,Europe,Desktop,17.99,PayPal,5,0.03,Horror,0
 aa471160-4ac5-01c8-5b70-1c2e31271e19,47,Female,Premium,2.95,51,Europe,Laptop,17.99,Credit Card,5,0.06,Drama,1
-16890d68-c757-0b35-532e-72ff3897a2f3,47,Male,Basic,2.3,22,Europe,TV,8.99,PayPal,5,0.1,Comedy,0
+16890d68-c757-0b35-532e-72ff3897a2f3,47,Male,Basic,2.3,22,Europe,TV,8.99,PayPal,5,0.1,Comedy,1
 c7b45091-e143-9524-8487-e4d17b5c84bb,34,Female,Premium,0.37,3,Europe,Mobile,17.99,Gift Card,5,0.09,Documentary,0
 87d6fc9e-c4ba-0769-0b52-86b278d96ce0,68,Female,Premium,7.68,48,Oceania,TV,17.99,Debit Card,4,0.16,Horror,0
 34b35532-4fcb-8711-8a17-9a64c8a582bc,61,Male,Standard,3.57,23,Europe,Mobile,13.99,Credit Card,4,0.15,Sci-Fi,0
@@ -835,7 +835,7 @@ e135f919-8a0d-361e-3bb1-8f1bd6db5bfd,36,Female,Standard,14.52,31,South America,D
 4e94d29b-6dce-2f7a-40e4-0a9833d2ab36,41,Female,Basic,2.0,17,Asia,Tablet,8.99,PayPal,2,0.11,Documentary,1
 b45c964a-07b9-9059-35cb-586880a0826d,46,Male,Premium,1.69,35,Europe,Laptop,17.99,Crypto,4,0.05,Action,1
 ae429afa-6b50-d302-3d07-1875079a899f,39,Other,Basic,31.29,20,South America,Laptop,8.99,Debit Card,5,1.49,Action,0
-1a501d03-283d-d8d9-ca5f-206c5a75c62a,47,Female,Basic,3.35,2,Asia,Desktop,8.99,Gift Card,4,1.12,Romance,1
+1a501d03-283d-d8d9-ca5f-206c5a75c62a,47,Female,Basic,3.35,2,Asia,Desktop,8.99,Gift Card,4,1.12,Romance,0
 a1eadee6-2174-0ecb-8683-f4555d10bf65,51,Male,Basic,31.7,31,North America,Laptop,8.99,Debit Card,5,0.99,Comedy,0
 85551d0e-ff0c-9543-0432-75077dd22193,27,Male,Premium,20.07,17,Oceania,Laptop,17.99,Gift Card,4,1.12,Horror,0
 9ccfb942-81d8-ca2d-7dad-345a40253a4e,34,Male,Basic,37.48,27,Europe,Desktop,8.99,Credit Card,3,1.34,Romance,0
@@ -849,7 +849,7 @@ b768d7ff-b09a-4430-1bff-38fcc6f6182d,35,Male,Premium,21.75,34,Africa,TV,17.99,Gi
 5390e5dc-81e7-e2bd-d07b-dfe08a4fa04e,60,Male,Basic,24.34,22,Africa,Mobile,8.99,Crypto,3,1.06,Sci-Fi,0
 abe4eb9f-699e-89ed-2884-55621157a588,54,Other,Standard,9.51,16,Africa,Mobile,13.99,PayPal,1,0.56,Sci-Fi,0
 fd5884df-b95d-8608-1281-369ded272bb8,25,Female,Basic,9.7,43,South America,Mobile,8.99,Crypto,3,0.22,Comedy,1
-29f89a09-101c-4c2e-e8f1-6ce9e808176a,19,Other,Basic,9.52,55,South America,Mobile,8.99,Debit Card,4,0.17,Horror,0
+29f89a09-101c-4c2e-e8f1-6ce9e808176a,19,Other,Basic,9.52,55,South America,Mobile,8.99,Debit Card,4,0.17,Horror,1
 1a8d7a7c-00ac-b36f-1a8b-0744e16a0b0b,55,Male,Standard,13.24,15,Europe,Mobile,13.99,Crypto,5,0.83,Romance,0
 e40b9658-cde9-10e8-c1af-56c43866f047,60,Female,Standard,13.2,30,North America,TV,13.99,PayPal,1,0.43,Comedy,0
 78936416-7138-b49a-f9a9-ccae268e7941,55,Other,Basic,13.5,31,South America,Laptop,8.99,PayPal,1,0.42,Comedy,1
@@ -873,15 +873,15 @@ a175b88b-90ed-9c1f-ee04-31c7d6abb86d,56,Other,Premium,10.5,52,Europe,Mobile,17.9
 446aa695-e956-45b1-8d9d-1c603611a8ce,51,Female,Basic,12.05,3,Africa,Desktop,8.99,Credit Card,5,3.01,Action,0
 5fc00bf5-abbc-3c10-cc99-73f1092fc3cc,43,Male,Basic,13.97,20,Asia,Desktop,8.99,Debit Card,5,0.67,Comedy,0
 08264d1e-32cc-7ccb-c268-b21ac1b8eba8,66,Female,Standard,48.51,35,Europe,Mobile,13.99,Debit Card,2,1.35,Horror,0
-e7914133-a9e9-14ea-d1d5-e763d3512c10,46,Other,Basic,6.47,49,Asia,Mobile,8.99,Debit Card,4,0.13,Drama,0
+e7914133-a9e9-14ea-d1d5-e763d3512c10,46,Other,Basic,6.47,49,Asia,Mobile,8.99,Debit Card,4,0.13,Drama,1
 082bf4ef-c844-fb16-7f7d-4defdd60e8eb,38,Female,Standard,23.65,56,South America,Desktop,13.99,Gift Card,3,0.41,Comedy,0
 4881561d-2c16-1969-b9bf-7228b7ae00f2,50,Female,Basic,3.48,14,Europe,TV,8.99,Crypto,5,0.23,Documentary,1
 62687333-074e-d779-0dc7-57e0ee821a6f,23,Female,Standard,19.45,0,Africa,Laptop,13.99,Debit Card,5,19.45,Action,0
 2fe29dd7-a210-7bce-d70b-216b4395fa76,45,Male,Standard,0.58,22,Oceania,Mobile,13.99,PayPal,1,0.03,Romance,1
 6b9b5763-ec0a-9c2d-ffaa-a0a47ccae96d,33,Male,Premium,11.65,30,South America,Laptop,17.99,Crypto,4,0.38,Documentary,0
 634376bb-b914-1335-4c94-a269e44886e7,31,Male,Basic,8.6,2,Oceania,TV,8.99,Gift Card,3,2.87,Horror,0
-e9fc15f6-abb7-24da-d471-47a255211f20,28,Female,Basic,1.91,12,North America,TV,8.99,PayPal,4,0.15,Action,0
-b8d4ae80-2f94-8858-a737-e4335e63eacf,42,Female,Basic,9.44,54,Asia,Laptop,8.99,PayPal,5,0.17,Comedy,0
+e9fc15f6-abb7-24da-d471-47a255211f20,28,Female,Basic,1.91,12,North America,TV,8.99,PayPal,4,0.15,Action,1
+b8d4ae80-2f94-8858-a737-e4335e63eacf,42,Female,Basic,9.44,54,Asia,Laptop,8.99,PayPal,5,0.17,Comedy,1
 ea0b778a-bade-0a06-edf7-b90ed402d100,56,Male,Premium,0.3,28,South America,Laptop,17.99,Crypto,1,0.01,Documentary,1
 4591a098-43d6-792f-1986-b451f5004fee,28,Female,Premium,0.28,48,Africa,Desktop,17.99,PayPal,5,0.01,Action,1
 c7c59437-549f-417b-ef4b-31559459c12c,59,Other,Premium,8.77,20,North America,Laptop,17.99,Debit Card,3,0.42,Romance,0
@@ -942,7 +942,7 @@ dd5c0119-62aa-1c41-c5a3-16f76cbdd4e7,64,Other,Premium,1.88,41,North America,Lapt
 987be799-20a7-ed70-5301-fd6585ea0202,52,Male,Standard,1.24,23,South America,TV,13.99,Credit Card,1,0.05,Action,1
 45ef0a43-02ee-fb9a-3100-a02a82ad6048,32,Male,Basic,9.89,13,Asia,Laptop,8.99,Crypto,1,0.71,Horror,0
 139745cb-dfe3-9123-138f-66a6ca95a4af,64,Female,Standard,15.25,42,Europe,Tablet,13.99,Debit Card,1,0.35,Sci-Fi,1
-ec2a8daf-511f-909c-4005-1fdefe764e3f,54,Other,Standard,1.03,5,South America,Mobile,13.99,Credit Card,1,0.17,Action,0
+ec2a8daf-511f-909c-4005-1fdefe764e3f,54,Other,Standard,1.03,5,South America,Mobile,13.99,Credit Card,1,0.17,Action,1
 297fe48e-624c-130c-1c22-9d5640b3b4d0,59,Female,Basic,7.27,59,Europe,Desktop,8.99,Credit Card,3,0.12,Documentary,1
 71615be0-e0be-96b2-de40-c0f77d40bd20,37,Female,Standard,5.27,42,Oceania,Mobile,13.99,Credit Card,4,0.12,Documentary,0
 f8beef2e-6b4e-50c8-8a8c-0ead2a77b562,24,Female,Premium,8.2,52,Oceania,Laptop,17.99,Credit Card,2,0.15,Drama,1
@@ -958,7 +958,7 @@ a34b1bd0-00e9-9262-cd00-ce7cf8692e96,36,Other,Standard,7.72,1,Asia,Mobile,13.99,
 dfa721c5-ddbc-72b7-16cb-7dc397ada2e4,29,Female,Premium,7.03,38,Asia,Mobile,17.99,Crypto,4,0.18,Sci-Fi,1
 3195f6e8-3945-ba2d-b125-b6b8f21ab7e3,59,Female,Premium,3.64,14,Europe,Laptop,17.99,Credit Card,2,0.24,Comedy,1
 32f99597-ff01-413f-73a2-35612c76c606,58,Male,Standard,8.68,54,North America,Mobile,13.99,Crypto,5,0.16,Drama,1
-25f3a4d3-5df0-a251-8629-2c114f1a1371,37,Female,Basic,16.91,36,Europe,Desktop,8.99,PayPal,5,0.46,Drama,0
+25f3a4d3-5df0-a251-8629-2c114f1a1371,37,Female,Basic,16.91,36,Europe,Desktop,8.99,PayPal,5,0.46,Drama,1
 e6d2baa2-9004-ebd6-1715-31259d5a7b93,62,Female,Premium,12.68,50,North America,Tablet,17.99,PayPal,2,0.25,Romance,1
 cb41cd72-9282-7b15-95b6-a5b131bdf635,46,Female,Premium,0.55,14,Europe,Tablet,17.99,Credit Card,1,0.04,Action,1
 95827646-7424-9ab9-412d-a7b36d57f07d,30,Male,Basic,1.5,57,South America,Tablet,8.99,Gift Card,4,0.03,Action,1
@@ -982,7 +982,7 @@ ba15924d-4097-2034-fb5c-f103963de0c0,23,Female,Premium,3.82,45,Africa,Desktop,17
 aa58ef37-b6c7-fdf8-89f3-d07b180499ba,45,Male,Premium,1.97,51,South America,Mobile,17.99,Gift Card,4,0.04,Horror,1
 92ed5d2a-7294-e113-06a9-85f70e44d240,69,Female,Standard,4.81,32,Asia,Desktop,13.99,Debit Card,5,0.15,Romance,1
 1283a209-0bfe-551e-62b4-64e2caf41696,48,Other,Standard,31.99,9,Africa,Tablet,13.99,PayPal,2,3.2,Action,0
-59fefb9f-d254-2b40-a914-1bd93071784d,27,Other,Standard,0.27,3,North America,Desktop,13.99,PayPal,3,0.07,Documentary,0
+59fefb9f-d254-2b40-a914-1bd93071784d,27,Other,Standard,0.27,3,North America,Desktop,13.99,PayPal,3,0.07,Documentary,1
 3320140b-658d-5707-f146-99c814c7eca3,30,Male,Standard,7.61,22,South America,Laptop,13.99,PayPal,4,0.33,Documentary,0
 e53dcc30-0dda-20b0-7aa1-21c1d9f5548f,38,Male,Standard,22.36,29,Europe,Mobile,13.99,Credit Card,3,0.75,Action,0
 df9dbba2-b0e9-571b-6983-22d0399879b3,39,Other,Basic,7.63,56,Africa,Tablet,8.99,PayPal,2,0.13,Romance,1
